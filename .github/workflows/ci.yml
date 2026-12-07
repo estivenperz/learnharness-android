@@ -66,6 +66,13 @@ jobs:
           test "$("$ANDROID_HOME/cmdline-tools/latest/bin/apkanalyzer" manifest application-id "$apk")" = "ai.learnharness.android"
           python3 android/verify_apk.py --application-id ai.learnharness.android "$apk"
           python3 -m unittest android.tests.test_verify_apk
+      - name: Upload debug APK
+        uses: actions/upload-artifact@v7
+        with:
+          name: learnharness-android-debug
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 7
 
   standalone:
     name: Standalone (${{ matrix.platform }})
