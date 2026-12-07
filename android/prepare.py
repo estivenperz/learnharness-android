@@ -177,7 +177,7 @@ def main():
         "Android port source accompanies the APK.\n"
         "Termux build recipes and patches: https://github.com/termux/termux-packages\n"
         "Exact binaries and SHA-256 checksums: termux-lock.json\n"
-        "Node.js: https://nodejs.org/dist/v26.13.0/\n"
+        "Node.js: https://nodejs.org/dist/v26.14.0/\n"
         f"resvg source: https://github.com/yisibl/resvg-js/tree/{RESVG_REV} (MPL-2.0); Cargo.lock accompanies the source.\n"
         "Canvas source/version: package-lock.json in the source archive.\n"
     )
